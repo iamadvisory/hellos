@@ -20,7 +20,7 @@ int main(void) {
     char buffer[256];
 
     getLinux_distro(buffer, sizeof(buffer));
-    printInfo("OS", "%s", buffer);
+    printInfo("Distro", "%s", buffer);
 
     getKernel(buffer, sizeof(buffer));
     printInfo("Kernel", "%s", buffer);
